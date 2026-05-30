@@ -9,18 +9,18 @@ public class ConfigDB {
 
     public ConfigDB() {
         // === PRODUCCION — Servidor tecnoweb ===
-        // this.user     = "grupo21sa";
-        // this.password = "grup021grup021*";
-        // this.host     = "db.tecnoweb.org.bo";
-        // this.port     = "5432";
-        // this.dbName   = "db_grupo21sa";
+        this.user     = "grupo21sa";
+        this.password = "grup021grup021*";
+        this.host     = "db.tecnoweb.org.bo";
+        this.port     = "5432";
+        this.dbName   = "db_grupo21sa";
 
         // === LOCAL — Docker PostgreSQL para pruebas ===
-        this.user     = "grupo21sa";
-        this.password = "grup021grup021";
-        this.host     = "127.0.0.1";
-        this.port     = "5433";
-        this.dbName   = "db_grupo21sa";
+        // this.user     = "grupo21sa";
+        // this.password = "grup021grup021";
+        // this.host     = "127.0.0.1";
+        // this.port     = "5433";
+        // this.dbName   = "db_grupo21sa";
     }
 
     public String getUser()     { return user; }
