@@ -13,6 +13,7 @@ com\tecnoweb\grupo21sa\command\handler\HandleCuota.class
 com\tecnoweb\grupo21sa\TestLocal.class
 com\tecnoweb\grupo21sa\TestCmd.class
 com\tecnoweb\grupo21sa\data\DUsuario.class
+com\tecnoweb\grupo21sa\RunSeed.class
 com\tecnoweb\grupo21sa\utils\Extractor.class
 com\tecnoweb\grupo21sa\communication\SendEmail$1.class
 com\tecnoweb\grupo21sa\business\BCategoria.class
@@ -40,6 +41,7 @@ com\tecnoweb\grupo21sa\command\handler\HandleCategoria.class
 com\tecnoweb\grupo21sa\command\handler\HandlePromocion.class
 com\tecnoweb\grupo21sa\command\handler\HandleUsuario.class
 com\tecnoweb\grupo21sa\business\BPedido.class
+com\tecnoweb\grupo21sa\RunSQL.class
 com\tecnoweb\grupo21sa\data\DCatalogo.class
 com\tecnoweb\grupo21sa\business\BVenta.class
 com\tecnoweb\grupo21sa\data\DPromocion.class
